@@ -1,0 +1,7 @@
+# Functions the launcher replaces with native code (src/hle_spawn.cpp)
+80144B60
+8012FBDC
+8012EF30
+8012EFB0
+8000AF24
+8012F564

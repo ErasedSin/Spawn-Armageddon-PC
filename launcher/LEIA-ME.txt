@@ -1,0 +1,40 @@
+SPAWN: ARMAGEDDON - PC NATIVO
+=============================
+
+Port nativo para PC de Spawn: Armageddon (GameCube), feito por recompilação
+estática: o código do jogo foi traduzido para o PC e roda direto, sem emulador.
+
+O jogo NÃO vem junto. Você precisa da sua cópia de Spawn: Armageddon de
+GameCube (EUA, ID GPWEAF), em ISO ou GCM.
+- Se o seu arquivo for RVZ: abra o Dolphin, clique com o botão direito no jogo,
+  "Converter arquivo", formato ISO.
+
+COMO JOGAR
+1. Abra o "Spawn.exe".
+2. Na aba JOGO, clique em "Procurar..." e escolha o ISO.
+3. Ajuste vídeo, áudio e controle se quiser e clique em JOGAR.
+
+No jogo:
+- F11 ou Alt+Enter: tela cheia / janela.
+- Esc: sai da tela cheia; em janela, fecha o jogo.
+
+CONTROLE
+- Controles de Xbox e compatíveis (XInput) funcionam direto, com vibração.
+- Na aba CONTROLE dá para trocar os botões, ajustar zona morta, sensibilidade e
+  curva de cada analógico, inverter eixos e testar tudo ao vivo.
+- O teclado também funciona (aba TECLADO).
+
+REQUISITOS
+- Windows 10 ou 11, 64 bits, placa de vídeo com DirectX 11.
+- Se o jogo rodar lento num notebook, marque "Usar a placa de vídeo dedicada"
+  na aba JOGO.
+
+ARQUIVOS
+- game\spawn.ini: todas as configurações (o launcher grava aqui).
+- game\memcard_a.raw: o memory card do slot A (59 blocos), com os saves.
+  Faça backup deste arquivo. Na primeira vez o jogo pede para formatar.
+- game\logs\spawn.log: log da última partida (mande junto se der problema).
+
+Projeto de fãs, sem ligação com a Namco, a Atari ou a Todd McFarlane
+Productions. Recompilador e runtime: gcrecomp (sp00nznet, licença MIT,
+veja game\LICENSE-gcrecomp.txt).

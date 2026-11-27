@@ -1,0 +1,3 @@
+[submodule "gcrecomp"]
+	path = gcrecomp
+	url = https://github.com/sp00nznet/gcrecomp.git

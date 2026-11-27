@@ -1,0 +1,43 @@
+# Game files: never published (each player uses their own disc)
+disc/
+*.iso
+*.gcm
+*.dol
+*.rvz
+*.wia
+spawn/recompiled/
+gen-tmp/
+tools/funcs.json
+texdump*/
+shots*/
+*.wav
+memcard_*.raw
+spawn.ini
+spawn/shader_cache/
+
+# Official art (stays on this PC)
+launcher/art/
+
+# Builds and packages
+spawn/build*/
+spawn/lib/
+launcher/bin/
+dist/
+*.profraw
+*.profdata
+build.log
+
+# Other projects kept here for reference
+/DolRecomp/
+/ikaruga/
+
+# Test leftovers
+spawn/hunt_*.txt
+spawn/play_test*.txt
+spawn/run_*.txt
+logs/
+/-p/
+
+# Private notes
+CLAUDE.md
+CLAUDE.local.md
